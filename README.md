@@ -1,37 +1,14 @@
-<h1 align="center">Ahmed Ibrahim</h1>
-<h3 align="center">Software Robotics Engineer | Mechanical Design Engineer | Teaching Assistant</h3>
+# Hi there 👋 , I'm Ahmed 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&logoColor=white)](https://linkedin.com/in/ahmed-ibrahimm)  [![CAD Portfolio](https://img.shields.io/badge/CAD%20Portfolio-red?logo=solidworks&logoColor=white)](https://drive.google.com/file/d/1QpPVWFygHq2K1dWJjpIf5SHxrX0Bt31A/view?usp=sharing)  [![CV](https://img.shields.io/badge/CV-blue?logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1XG0N5yDFMuKW9uHzB1QijOk6I8eYWz_t/view?usp=sharing) [![Mechanical Project](https://img.shields.io/badge/Mechanical%20Project-gray?logo=googledrive&logoColor=white)](https://drive.google.com/drive/folders/1XbuAxrhtAVO_wllGAczu5VHtlYxPGJ66?usp=sharing)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&logoColor=white)](https://linkedin.com/in/ahmed-ibrahimm)
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?size=24&center=true&vCenter=true&width=600&duration=3000&lines=Software+Robotics+Engineer;Mechanical+Design+Engineer;Teaching+Assistant;ROS+%7C+AI+%7C+Computer+Vision+Enthusiast" />
 
----
+- I graduated from Mechanical Engineering, Fayoum University (ranked 2nd in my class) and am currently pursuing my Master in Robotics at EJUST, Egypt.<br>
+- I also serve as a Teaching Assistant in the Mechanical Department at Fayoum University, sharing knowledge and mentoring students in robotics, mechanical design, and programming.<br>
+- I have hands-on experience in Autonomous Mobile Robots (AMR) using ROS and ROS2 for navigation, localization, SLAM, and robot control, while also being proficient in SolidWorks for mechanical design.<br>
+- My goal is to work on innovative robotics projects, contribute to cutting-edge research, and pursue opportunities in the robotics industry.
 
-## 🚀 About Me
-Software Robotics Engineer with a strong background in **mechanical design**, **robot modeling**, and **robotics software development**.  
-Currently pursuing an **MSc in Robotics**, working on autonomous systems, perception, and robot control using ROS/ROS2.
-
-I combine mechanical engineering fundamentals with robotics software to design, build, simulate, and program real and virtual robots.
-
----
-
-## 🔧 Core Skills
-- **Robotics:** ROS, ROS2, URDF/Xacro, TF, SLAM, Gazebo  
-- **Software:** Python, C++, Linux, Git  
-- **Perception:** LiDAR, RGB-D cameras, OpenCV  
-- **Mechanical Design:** SolidWorks, CATIA, 3D modeling & assemblies  
-- **Control & Kinematics:** Mobile robots, differential/skid-steer kinematics  
-
-
----
-
-## 📂 What I'm Currently Working On
-- Pursuing **Master’s in Robotics**  
-- Developing ROS1 → ROS2 migrations for AMR systems  
-- Creating hands-on robotics & simulation projects (`AMR_Ros1_skid_steer`, more coming…)  
-- Research related to **Search & Rescue robotics**  
-- Expanding mechanical + software integration in robotics systems  
-
-
----
 
 ## 💻 Tech Stack
 
@@ -61,6 +38,7 @@ I combine mechanical engineering fundamentals with robotics software to design, 
   <img src="https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white" alt="C++"/>
   <img src="https://img.shields.io/badge/Bash-Scripting-121011?logo=gnubash&logoColor=white" alt="Bash"/>
   <img src="https://img.shields.io/badge/CMake-121011?logo=cmake&logoColor=white" alt="CMake"/>
+  <img src="https://img.shields.io/badge/LaTeX-008080?logo=latex&logoColor=white" alt="LaTeX"/>
 </p>
 
 <!-- Development Tools -->
@@ -74,7 +52,7 @@ I combine mechanical engineering fundamentals with robotics software to design, 
 </p>
 
 
----
+
 
 ## 📊 GitHub Stats:
 
@@ -82,16 +60,13 @@ I combine mechanical engineering fundamentals with robotics software to design, 
 |--------------|--------------|---------------|
 | <img src="https://github-readme-stats.vercel.app/api?username=A-ibrahim9&theme=dark&hide_border=false&include_all_commits=false&count_private=false" height="500"/> | <img src="https://nirzak-streak-stats.vercel.app/?user=A-ibrahim9&theme=dark&hide_border=false"  height="500"/> | <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=A-ibrahim9&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact" height="500"/> |
 
----
+
 ## 🤝 Let's Collaborate!
 
-I’m open to **collaborating on robotics, AI, and autonomous systems projects**.  
-Feel free to **fork my repositories**, submit pull requests, or reach out to discuss new ideas!  
+- open to **collaborating on robotics, AI, autonomous systems, and Mechanical Engineering projects**  
+- Feel free to **fork my repositories**, submit pull requests, or reach out to discuss new ideas!  
+- Excited to explore new opportunities in robotics, computer vision, and mechanical engineering!
 
-#### 🌟 How You Can Contribute
-- Robotics simulations and ROS/ROS2 projects  
-- AI & Computer Vision experiments  
-- CAD & Mechanical design collaborations  
 
 Let’s **build, learn, and innovate together!**
 
